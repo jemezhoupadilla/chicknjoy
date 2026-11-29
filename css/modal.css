@@ -1,0 +1,125 @@
+.demo-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: rgba(30, 20, 10, 0.55);
+  font-family: var(--font-hero);
+  animation: demo-modal-in 0.25s ease both;
+}
+
+.demo-modal--success {
+  background-color: var(--cream-hero);
+}
+
+.demo-modal__box {
+  display: flex;
+  flex-direction: column;
+  width: 38rem;
+  max-width: 100%;
+  min-height: 25.5rem;
+  padding: 3rem 2.8rem 2.6rem 2.8rem;
+  background-color: var(--cream-hero);
+  border: 1px solid #b59a82;
+  border-radius: 2.2rem;
+  text-align: center;
+}
+
+.demo-modal--success .demo-modal__box {
+  background-color: var(--white);
+}
+
+.demo-modal__title {
+  font-weight: 400;
+  font-size: 2.6rem;
+  line-height: 3.4rem;
+  color: #2a2a2a;
+}
+
+.demo-modal__body {
+  flex: 1;
+  margin-top: 1.4rem;
+  font-size: 1.4rem;
+  line-height: 2.1rem;
+  color: #6b6b6b;
+}
+
+.demo-modal__body p + p {
+  margin-top: 1.6rem;
+}
+
+.demo-modal__body .demo-modal__note {
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+}
+
+.demo-modal__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2.4rem;
+}
+
+.demo-modal__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 5rem;
+  background-color: #111111;
+  border-radius: 2.5rem;
+  font-family: var(--font-hero);
+  font-size: 1.5rem;
+  color: var(--white);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.demo-modal__btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.25);
+}
+
+.demo-modal__btn:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 2px;
+}
+
+.demo-modal__btn--ghost {
+  background-color: transparent;
+  border: 1px solid #111111;
+  color: #111111;
+}
+
+body.demo-modal-open {
+  overflow: hidden;
+}
+
+@keyframes demo-modal-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@media (max-width: 767.98px) {
+
+  .demo-modal__box {
+    width: 32rem;
+    padding: 2.6rem 2.2rem 2.2rem 2.2rem;
+  }
+
+  .demo-modal__title {
+    font-size: 2.4rem;
+  }
+
+  .demo-modal__body {
+    font-size: 1.4rem;
+    line-height: 2.1rem;
+  }
+
+  .demo-modal__btn {
+    height: 4.8rem;
+    font-size: 1.6rem;
+  }
+}

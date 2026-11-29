@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chick n' Joy | A little Chick n' Joy in every bite</title>
+  <meta name="description" content="Chick n' Joy – spread your wings, find your joy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poetsen+One&family=Gelasio:wght@400;500&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600&family=Outfit:wght@300;400;500;600&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <header class="nav" id="site-nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="index.html" aria-label="Chick n' Joy home">
+        <img src="assets/images/logo.png" alt="Chick n' Joy" width="262" height="83">
+      </a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__menu" id="nav-menu" aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="index.html" class="is-active" aria-current="page">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn--red nav__signup" href="signup.html" data-auth="signup">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero__art" aria-hidden="true">
+        <img class="hero__wings" src="assets/images/hero-wings.png" alt="">
+        <img class="leaf leaf--tl" src="assets/images/leaf-3.png" alt="" aria-hidden="true">
+        <img class="leaf leaf--tr" src="assets/images/leaf-2.png" alt="" aria-hidden="true">
+        <img class="leaf leaf--bl" src="assets/images/leaf-1.png" alt="" aria-hidden="true">
+        <img class="leaf leaf--br" src="assets/images/leaf-4.png" alt="" aria-hidden="true">
+        <img class="leaf leaf--bowl" src="assets/images/leaf-5.png" alt="" aria-hidden="true">
+      </div>
+
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <span class="c-yellow">A little</span>
+          <span class="c-red">Chick n’ Joy</span>
+          <span class="c-yellow">in every bite</span>
+        </h1>
+        <p class="hero__tagline">Spread your wings,<br>find your joy.</p>
+        <div class="hero__actions">
+          <a class="btn btn--red btn--hero" href="#best-sellers">Order Now</a>
+          <a class="btn btn--red btn--hero" href="menu.html">View Menu</a>
+        </div>
+      </div>
+
+      <div class="ribbon" aria-hidden="true">
+        <p class="ribbon__text">HOT · JOYFUL · FRESH · JUICY · CRISPY · SPICY · HOT · JOYFUL · FRESH · JUICY · CRISPY · SPICY · HOT · JOYFUL · FRESH · JUICY · CRISPY · SPICY · HOT · JOYFUL · FRESH · JUICY · CRISPY · SPICY · </p>
+      </div>
+    </section>
+
+    <section class="best" id="best-sellers">
+      <h2 class="best__title">Our Best Sellers</h2>
+
+      <div class="best__grid">
+        <article class="product">
+          <img class="product__img" src="assets/images/chicken-plate.png" alt="Snow Cheese chicken wings">
+          <h3 class="product__name">Snow Cheese</h3>
+          <p class="product__desc">A sweet and savory cheddar coating with a rich and cheesy flavor.</p>
+          <p class="product__price">₱ 299</p>
+        </article>
+
+        <article class="product">
+          <img class="product__img" src="assets/images/chicken-plate.png" alt="Buffalo chicken wings">
+          <h3 class="product__name">Buffalo</h3>
+          <p class="product__desc">A tangy and spicy buffalo glaze with a bold and flavorful kick.</p>
+          <p class="product__price">₱ 250</p>
+        </article>
+
+        <article class="product">
+          <img class="product__img" src="assets/images/chicken-plate.png" alt="Salted Egg chicken wings">
+          <h3 class="product__name">Salted Egg</h3>
+          <p class="product__desc">A rich and creamy salted egg coating with a smooth and buttery taste.</p>
+          <p class="product__price">₱ 200</p>
+        </article>
+      </div>
+
+      <a class="btn btn--yellow best__cta" href="menu.html">See Menu</a>
+    </section>
+
+    <section class="promos" id="about">
+      <article class="promo promo--history">
+        <img class="promo__box" src="assets/images/wings-box.png" alt="Box of crispy chicken wings">
+        <h2 class="promo__title">Flavor that makes history!</h2>
+        <p class="promo__text">Every bite is bold, saucy, and unforgettable. Pick your flavor, add your dips, and dig in.</p>
+        <a class="btn btn--maroon promo__btn" href="menu.html">Explore the Menu</a>
+      </article>
+
+      <article class="promo promo--wings">
+        <h2 class="promo__title">More wings<br>more joy.</h2>
+        <p class="promo__text">Bring the crew: a big wing meal with four dipping sauces at a special price.</p>
+        <img class="promo__plate" src="assets/images/chicken-plate.png" alt="Bowl of crispy chicken wings">
+      </article>
+
+      <article class="promo promo--points">
+        <img class="promo__star" src="assets/images/star.png" alt="" aria-hidden="true">
+        <h2 class="promo__title">Earn points.<br>Get rewards.</h2>
+        <p class="promo__text">Earn 1 loyalty point for every ₱10 spent on eligible purchases.</p>
+        <a class="btn btn--yellow promo__btn" href="#rewards">See More</a>
+      </article>
+    </section>
+
+    <section class="campaign" id="rewards">
+      <div class="campaign__banner">
+        <h2 class="campaign__title">Earn points<br>for free!</h2>
+        <p class="campaign__text">Customers will earn 1 point for every ₱10 spent on eligible purchases, with points credited only after an order is marked as Completed.</p>
+        <a class="btn btn--red campaign__btn" href="signup.html">Learn More</a>
+        <span class="campaign__shadow" aria-hidden="true"></span>
+        <img class="campaign__phone" src="assets/images/phone.png" alt="Chick Rewards loyalty card on a phone">
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <h2 class="reviews__title">What people say about us!</h2>
+      <p class="reviews__sub">Don’t just take our word for it, hear it from our customers.</p>
+
+      <div class="reviews__rail">
+        <div class="reviews__track" id="reviews-track">
+          <blockquote class="review">
+            <span class="review__mark" aria-hidden="true">“</span>
+            <p>Grabe yung Snow Cheese, hindi tinipid sa powder! Super crispy pa rin kahit delivered na. Definitely my new go-to comfort food after class!</p>
+            <cite class="review__author">— Alden Recharge</cite>
+          </blockquote>
+          <blockquote class="review">
+            <span class="review__mark" aria-hidden="true">“</span>
+            <p>Sulit na sulit sa presyo! Ang lalaki ng cuts tapos boneless pa kaya diretso kain na. Babalik-balikan namin ng tropa yung Buffalo flavor.</p>
+            <cite class="review__author">— Analyn Muko</cite>
+          </blockquote>
+          <blockquote class="review">
+            <span class="review__mark" aria-hidden="true">“</span>
+            <p>Hands down the best salted egg chicken I’ve tried in a while. The glaze is rich and creamy without being overwhelming, and the chicken stays juicy inside.</p>
+            <cite class="review__author">— Kinna Rath</cite>
+          </blockquote>
+          <blockquote class="review">
+            <span class="review__mark" aria-hidden="true">“</span>
+            <p>Nag-order kami for movie night and ubos agad in 10 minutes! Ang sarap i-mix and match ng flavors, plus ang bilis pa ng delivery.</p>
+            <cite class="review__author">— Pining Garcia</cite>
+          </blockquote>
+          <blockquote class="review">
+            <span class="review__mark" aria-hidden="true">“</span>
+            <p>Legit yung anghang ng Buffalo! Mapapa-extra rice ka talaga sa sarap. 10/10 sa packaging at sa lasa!</p>
+            <cite class="review__author">— Kier Garcia</cite>
+          </blockquote>
+        </div>
+      </div>
+
+      <div class="dots" aria-label="Reviews pagination">
+        <button class="dot is-active" type="button" aria-label="Page 1" aria-current="true"></button>
+        <button class="dot" type="button" aria-label="Page 2"></button>
+        <button class="dot" type="button" aria-label="Page 3"></button>
+        <button class="dot" type="button" aria-label="Page 4"></button>
+        <button class="dot" type="button" aria-label="Page 5"></button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer__main">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <p class="footer__logo"><span class="c-yellow">Chick</span> <span class="c-red">n’ Joy</span></p>
+          <p class="footer__tagline">Spread your wings, find your joy...</p>
+
+          <div class="footer__block footer__block--address">
+            <h3>Address:</h3>
+            <p>123 San Bartolome<br>Novaliches, Qc</p>
+          </div>
+          <div class="footer__block footer__block--contact">
+            <h3>Contact Details:</h3>
+            <p>097790-89808<br>089080890<br>ChickNJoy@gmail.com</p>
+          </div>
+        </div>
+
+        <nav class="footer__col footer__col--explore" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col footer__col--help" aria-label="Need help?">
+          <h3>Need Help?</h3>
+          <ul>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html" data-auth="login">Log In</a></li>
+          </ul>
+          <a class="footer__mail" href="mailto:ChickNJoy@gmail.com">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+            <span>ChickNJoy@gmail.com</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+    <p class="footer__bar">© 2026 Chick n’ Joy</p>
+  </footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/reviews.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/rewards-coin.js"></script>
+  <script src="js/popup.js"></script>
+  <script src="js/spin.js"></script>
+</body>
+</html>

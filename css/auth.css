@@ -1,0 +1,240 @@
+.auth {
+  background-color: var(--cream-hero);
+  padding: 10.9rem 2rem;
+}
+
+.auth__box {
+  position: relative;
+  width: 79.5rem;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 9.6rem 13.4rem 7rem 13.4rem;
+  background: linear-gradient(to bottom, #ffb909, var(--red));
+  border-radius: 2.4rem;
+  font-family: var(--font-footer);
+}
+
+.auth__close {
+  position: absolute;
+  right: 4rem;
+  top: 3.2rem;
+  font-size: 3.2rem;
+  line-height: 3.2rem;
+  color: #555555;
+}
+
+.auth__title {
+  text-align: center;
+  font-family: var(--font-hero);
+  font-weight: 500;
+  font-size: 3.4rem;
+  line-height: 4rem;
+  color: #333333;
+}
+
+.auth__sub {
+  margin-top: 0.8rem;
+  text-align: center;
+  font-family: var(--font-hero);
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  color: #333333;
+}
+
+.auth__sub a {
+  color: #000000;
+  text-decoration: underline;
+}
+
+.social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.7rem;
+  width: 100%;
+  height: 7rem;
+  margin-top: 1.7rem;
+  background-color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 3.5rem;
+  font-family: var(--font-footer);
+  font-size: 2.6rem;
+  color: #333333;
+}
+
+.social img {
+  height: 3rem;
+  width: auto;
+}
+
+.social--first {
+  margin-top: 4.3rem;
+}
+
+.auth__or {
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+  height: 3rem;
+  margin-top: 4.3rem;
+  color: #ffffff;
+  font-size: 2.4rem;
+}
+
+.auth__or span.line {
+  flex: 1;
+  height: 1px;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.auth__info {
+  margin-top: 4.2rem;
+  text-align: center;
+  font-size: 1.8rem;
+  line-height: 2.2rem;
+  color: #ffffff;
+}
+
+.auth__label {
+  display: block;
+  margin-top: 2rem;
+  font-size: 1.8rem;
+  line-height: 2rem;
+  color: #ffffff;
+}
+
+.auth__input {
+  display: block;
+  width: 100%;
+  height: 5.6rem;
+  margin-top: 0.9rem;
+  padding: 0 1.6rem;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 0.8rem;
+  font-family: var(--font-footer);
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.auth__input:focus {
+  outline: none;
+  border-color: #ffffff;
+}
+
+.auth__terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.4rem;
+  margin-top: 2.4rem;
+  font-size: 1.8rem;
+  line-height: 2.6rem;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.auth__check {
+  flex: none;
+  appearance: none;
+  -webkit-appearance: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  margin: 0.1rem 0 0 0;
+  background-color: #ffffff;
+  border: 1px solid #111111;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.auth__check:checked {
+  background-color: #111111;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 80%;
+}
+
+.auth__check:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.auth__link {
+  font-size: inherit;
+  line-height: inherit;
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+.auth__message {
+  min-height: 2.4rem;
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 1.8rem;
+  line-height: 2.4rem;
+  color: #ffffff;
+}
+
+.auth__message.is-error {
+  padding: 0.8rem 1.2rem;
+  background-color: rgba(0, 0, 0, 0.35);
+  border-radius: 0.8rem;
+}
+
+.auth__message.is-success {
+  padding: 0.8rem 1.2rem;
+  background-color: rgba(0, 120, 40, 0.55);
+  border-radius: 0.8rem;
+}
+
+.auth__submit {
+  display: block;
+  width: 100%;
+  height: 6.4rem;
+  margin-top: 2rem;
+  background-color: #a81616;
+  border-radius: 3.2rem;
+  text-align: center;
+  font-family: var(--font-hero);
+  font-weight: 500;
+  font-size: 2.6rem;
+  color: #ffd9d9;
+}
+
+.auth__submit:hover {
+  background-color: #8f1010;
+}
+
+@media (max-width: 767.98px) {
+
+  .auth {
+    padding: 3rem 1.5rem;
+  }
+
+  .auth__box {
+    padding: 7rem 2.4rem 3.5rem 2.4rem;
+  }
+
+  .auth__title {
+    font-size: 2.6rem;
+  }
+
+  .social {
+    height: 5.6rem;
+    font-size: 1.8rem;
+  }
+
+  .auth__input {
+    font-size: 1.6rem;
+  }
+
+  .auth__terms {
+    font-size: 1.5rem;
+    line-height: 2.2rem;
+  }
+
+  .auth__submit {
+    font-size: 2rem;
+  }
+}
